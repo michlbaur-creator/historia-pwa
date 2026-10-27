@@ -1,4 +1,4 @@
-const CACHE = 'historia-v53';
+const CACHE = 'historia-v54';
 const CORE = [
   '/',
   '/manifest.webmanifest',

@@ -40,8 +40,9 @@ export default function Impressum() {
         <section>
           <h2>Datenschutz</h2>
           <p>
-            Historia ist eine Web-App ohne Nutzerkonto, Tracking oder Werbung.
-            Die App selbst übermittelt keine persönlichen Lern- oder
+            Historia ist eine Web-App ohne Nutzerkonto, Tracking oder Werbung –
+            es gibt nur eine einfache Besucherzählung ohne Cookies (siehe
+            unten). Die App selbst übermittelt keine persönlichen Lern- oder
             Nutzungsdaten an den Betreiber.
           </p>
           <p>
@@ -53,6 +54,13 @@ export default function Impressum() {
             Beim Aufruf verarbeitet der Hosting-Dienst technisch notwendige
             Verbindungsdaten, beispielsweise IP-Adresse und Zeitpunkt des
             Abrufs, um die Website auszuliefern und sicher zu betreiben.
+          </p>
+          <p>
+            <strong>Besucherzählung:</strong> Damit ich sehe, welche Seiten
+            gern genutzt werden, zähle ich die Aufrufe mit GoatCounter. Dabei
+            werden keine Cookies gesetzt, keine Namen gespeichert und keine
+            Profile angelegt. Ich sehe nur Zahlen, zum Beispiel „Seite Vogelpass:
+            12 Aufrufe“. Wer du bist, erfahre ich dadurch nicht.
           </p>
         </section>
         <section>
