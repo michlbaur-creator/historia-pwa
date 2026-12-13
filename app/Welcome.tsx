@@ -66,7 +66,7 @@ export default function Welcome() {
           </strong>
         </a>
       </div>
-      <SiteFooter />
+      <SiteFooter showVoiceCredit />
     </main>
   );
 }
