@@ -1,3 +1,4 @@
+import { withFishAudio } from './fish-audio';
 import {
   historiaLearning,
   type HistoriaDiscovery,
@@ -47,7 +48,7 @@ const media = (id: number) => ({
   ...historiaLearning[id],
 });
 
-export const historiaScenes: HistoriaScene[] = [
+const historiaScenesOriginal: HistoriaScene[] = [
   {
     id: 1,
     shortTitle: 'Narmer',
@@ -284,3 +285,7 @@ export const historiaScenes: HistoriaScene[] = [
     ...media(16),
   },
 ];
+
+export const historiaScenes: HistoriaScene[] = historiaScenesOriginal.map((scene) =>
+  withFishAudio(1, scene),
+);

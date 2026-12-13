@@ -68,7 +68,8 @@ export default function Impressum() {
           <p>
             Teile der Texte, Grafiken und Illustrationen wurden mit
             Unterstützung generativer KI erstellt und anschließend redaktionell
-            geprüft.
+            geprüft. Die Sprecheraufnahmen wurden mit einer KI-Nachbildung
+            der eigenen Stimme von Michael Baur erzeugt.
           </p>
         </section>
         <section>

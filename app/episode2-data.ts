@@ -1,3 +1,4 @@
+import { withFishAudio } from './fish-audio';
 import type { HistoriaScene } from './data';
 
 const episode2Asset = '/assets/historia/episode2';
@@ -966,7 +967,7 @@ const episode2Scenes: HistoriaScene[] = [
   },
 ];
 
-export const historiaEpisode2Scenes: HistoriaScene[] = episode2Scenes.map(
+const historiaEpisode2ScenesOriginal: HistoriaScene[] = episode2Scenes.map(
   (scene) => {
     const mapRevision = scene.id >= 6 && scene.id <= 10 ? '?v=20260910b' : '';
 
@@ -1016,4 +1017,8 @@ export const historiaEpisode2Scenes: HistoriaScene[] = episode2Scenes.map(
         : undefined,
     };
   },
+);
+
+export const historiaEpisode2Scenes: HistoriaScene[] = historiaEpisode2ScenesOriginal.map((scene) =>
+  withFishAudio(2, scene),
 );

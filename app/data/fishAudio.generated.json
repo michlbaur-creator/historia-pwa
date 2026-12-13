@@ -1,0 +1,418 @@
+[
+  {
+    "id": "E01_S01",
+    "episode": 1,
+    "scene": 1,
+    "path": "/assets/fish-micha-v1/E01_S01.mp3",
+    "duration": 30.093042,
+    "textSha256": "33001ec68ff32bb69f2807fdebf031ffc3717b112144f2e1b7768689a100803d"
+  },
+  {
+    "id": "E01_S02",
+    "episode": 1,
+    "scene": 2,
+    "path": "/assets/fish-micha-v1/E01_S02.mp3",
+    "duration": 28.029375,
+    "textSha256": "013733e19c1575df3d1b2a51881a6850407b166999c1187fc1e2d63ff86e6ad2"
+  },
+  {
+    "id": "E01_S03",
+    "episode": 1,
+    "scene": 3,
+    "path": "/assets/fish-micha-v1/E01_S03.mp3",
+    "duration": 28.656292,
+    "textSha256": "67d9a2612942e25b9b0f6ce7a994b3ca6674ef7e6a95ecf51ab8d1e1f74a77db"
+  },
+  {
+    "id": "E01_S04",
+    "episode": 1,
+    "scene": 4,
+    "path": "/assets/fish-micha-v1/E01_S04.mp3",
+    "duration": 28.734667,
+    "textSha256": "3b2fc18e2b8b45a73b17da9e23a32eb841cea69a53775a694f6267507cbd4ec7"
+  },
+  {
+    "id": "E01_S05",
+    "episode": 1,
+    "scene": 5,
+    "path": "/assets/fish-micha-v1/E01_S05.mp3",
+    "duration": 28.682417,
+    "textSha256": "425d708dac7b3c6a45f4c90d599a72c28dd505a7e88fecb26d0fd782ae03d38f"
+  },
+  {
+    "id": "E01_S06",
+    "episode": 1,
+    "scene": 6,
+    "path": "/assets/fish-micha-v1/E01_S06.mp3",
+    "duration": 29.44,
+    "textSha256": "9420c5147846ba25bb74f447a55b797243cde57396d486f73735113ffdc0ca65"
+  },
+  {
+    "id": "E01_S07",
+    "episode": 1,
+    "scene": 7,
+    "path": "/assets/fish-micha-v1/E01_S07.mp3",
+    "duration": 29.100375,
+    "textSha256": "4a1c19d53ac1769c16a0cea6c52db05564f1851e101e506fd0b2d394b29d035a"
+  },
+  {
+    "id": "E01_S08",
+    "episode": 1,
+    "scene": 8,
+    "path": "/assets/fish-micha-v1/E01_S08.mp3",
+    "duration": 33.750167,
+    "textSha256": "583ec607c7925b2cc56fa63cd7910257d33b1e27dce3aa6c3ac87c0c8a2bdc96"
+  },
+  {
+    "id": "E01_S09",
+    "episode": 1,
+    "scene": 9,
+    "path": "/assets/fish-micha-v1/E01_S09.mp3",
+    "duration": 29.622833,
+    "textSha256": "c996a383b498c2a33f3e6fa065c1bfde9f6fcfd43e3f01f4830e45b165f0c9bd"
+  },
+  {
+    "id": "E01_S10",
+    "episode": 1,
+    "scene": 10,
+    "path": "/assets/fish-micha-v1/E01_S10.mp3",
+    "duration": 29.622833,
+    "textSha256": "ccbc0caef406afb2ef7bca5365d434e0e272bbf41c46cc61a5757b7085e45cde"
+  },
+  {
+    "id": "E01_S11",
+    "episode": 1,
+    "scene": 11,
+    "path": "/assets/fish-micha-v1/E01_S11.mp3",
+    "duration": 31.477542,
+    "textSha256": "e516894ea577bd7653b9b10634992cd470e37975f2f39a57674b1bd9826bb16a"
+  },
+  {
+    "id": "E01_S12",
+    "episode": 1,
+    "scene": 12,
+    "path": "/assets/fish-micha-v1/E01_S12.mp3",
+    "duration": 28.969792,
+    "textSha256": "83e1d7ce15280c9d32eeeb3205557cc2475b2d9486e730d4e22894bb0a186d97"
+  },
+  {
+    "id": "E01_S13",
+    "episode": 1,
+    "scene": 13,
+    "path": "/assets/fish-micha-v1/E01_S13.mp3",
+    "duration": 29.07425,
+    "textSha256": "2dc100a49e6211177c4a665fe74d3f0448157ec3b20813b717f02179efb3c6ba"
+  },
+  {
+    "id": "E01_S14",
+    "episode": 1,
+    "scene": 14,
+    "path": "/assets/fish-micha-v1/E01_S14.mp3",
+    "duration": 29.492208,
+    "textSha256": "fa7b76551ad779753a36ed6316d7b05a50f78d9f972d696ca15269da1bdd4f8b"
+  },
+  {
+    "id": "E01_S15",
+    "episode": 1,
+    "scene": 15,
+    "path": "/assets/fish-micha-v1/E01_S15.mp3",
+    "duration": 33.149375,
+    "textSha256": "a80cac43ab0b14ea1dc672dc94a363f9219ee6d1733c0955561b85e81613ba54"
+  },
+  {
+    "id": "E01_S16",
+    "episode": 1,
+    "scene": 16,
+    "path": "/assets/fish-micha-v1/E01_S16.mp3",
+    "duration": 32.417958,
+    "textSha256": "1ccb68c039915c22199a76d5130d5c613b6b9df25346f6110cd17b262914671b"
+  },
+  {
+    "id": "E02_S01",
+    "episode": 2,
+    "scene": 1,
+    "path": "/assets/fish-micha-v1/E02_S01.mp3",
+    "duration": 33.933042,
+    "textSha256": "4b4f30830730f6584c683055fa37e42a252677546383b069f38b28cc8edda412"
+  },
+  {
+    "id": "E02_S02",
+    "episode": 2,
+    "scene": 2,
+    "path": "/assets/fish-micha-v1/E02_S02.mp3",
+    "duration": 30.171417,
+    "textSha256": "c23a53653845f0595c8f3e41a110c8ae0fe0cc3af8b63a7e059eb3cfce08e600"
+  },
+  {
+    "id": "E02_S03",
+    "episode": 2,
+    "scene": 3,
+    "path": "/assets/fish-micha-v1/E02_S03.mp3",
+    "duration": 37.381208,
+    "textSha256": "ee64fa902b04ed118eeb9c3057fb590834c857c312fb4ca17dab95ff4950c3bb"
+  },
+  {
+    "id": "E02_S04",
+    "episode": 2,
+    "scene": 4,
+    "path": "/assets/fish-micha-v1/E02_S04.mp3",
+    "duration": 31.373042,
+    "textSha256": "e8b6f2741ce0f5a905cf9fb770af56753303517e0223805fb7b68baf8c2ec488"
+  },
+  {
+    "id": "E02_S05",
+    "episode": 2,
+    "scene": 5,
+    "path": "/assets/fish-micha-v1/E02_S05.mp3",
+    "duration": 36.075083,
+    "textSha256": "7bf78cd5b6b42036876a893740072ee91a397cff507aee7487c0d8b0692b9c20"
+  },
+  {
+    "id": "E02_S06",
+    "episode": 2,
+    "scene": 6,
+    "path": "/assets/fish-micha-v1/E02_S06.mp3",
+    "duration": 32.496292,
+    "textSha256": "6af06ca5267768edc6e5b48446a8ac0155efce7e20503fa5e0b8340943aa97b8"
+  },
+  {
+    "id": "E02_S07",
+    "episode": 2,
+    "scene": 7,
+    "path": "/assets/fish-micha-v1/E02_S07.mp3",
+    "duration": 35.108542,
+    "textSha256": "780d23cd2b673c802032d9301bfe166ee6ec25b520a8447054ae813cb399f7e8"
+  },
+  {
+    "id": "E02_S08",
+    "episode": 2,
+    "scene": 8,
+    "path": "/assets/fish-micha-v1/E02_S08.mp3",
+    "duration": 30.328125,
+    "textSha256": "3c508612cb26941a68c258e02d6584635adaf9bb308bcc3c7c583972e6f83874"
+  },
+  {
+    "id": "E02_S09",
+    "episode": 2,
+    "scene": 9,
+    "path": "/assets/fish-micha-v1/E02_S09.mp3",
+    "duration": 34.29875,
+    "textSha256": "1e076deaee3fe0f4d0db2751c7616f45155f032e52d84ec4e9984b9d311ea8c2"
+  },
+  {
+    "id": "E02_S10",
+    "episode": 2,
+    "scene": 10,
+    "path": "/assets/fish-micha-v1/E02_S10.mp3",
+    "duration": 34.351,
+    "textSha256": "fff729d6450a407ae429624874e81facbde543fe6baa1cb982beb4e06e3763ed"
+  },
+  {
+    "id": "E02_S11",
+    "episode": 2,
+    "scene": 11,
+    "path": "/assets/fish-micha-v1/E02_S11.mp3",
+    "duration": 36.388542,
+    "textSha256": "326f58fab61dcbc13700001c80f945ec9b2e3145e12bb01efe91562f9a36bd71"
+  },
+  {
+    "id": "E02_S12",
+    "episode": 2,
+    "scene": 12,
+    "path": "/assets/fish-micha-v1/E02_S12.mp3",
+    "duration": 33.802417,
+    "textSha256": "fb5589589800ee05b0fe456f790b4f04fce8c4cab6adbc493cab19c719e41dad"
+  },
+  {
+    "id": "E02_S13",
+    "episode": 2,
+    "scene": 13,
+    "path": "/assets/fish-micha-v1/E02_S13.mp3",
+    "duration": 34.50775,
+    "textSha256": "cf5365a2727b508f82a6916cfa9821fbbc888ec5194e60073fdd70888e26a21d"
+  },
+  {
+    "id": "E02_S14",
+    "episode": 2,
+    "scene": 14,
+    "path": "/assets/fish-micha-v1/E02_S14.mp3",
+    "duration": 33.697958,
+    "textSha256": "74cf12ce8f8fe4d1192dca05978ebca847b9efb5d200af35ae213dd71768d032"
+  },
+  {
+    "id": "E02_S15",
+    "episode": 2,
+    "scene": 15,
+    "path": "/assets/fish-micha-v1/E02_S15.mp3",
+    "duration": 39.31425,
+    "textSha256": "196ab3fa237ecc4b39230998f84a3a1109c93aedaf87f3c083f67c4296850d91"
+  },
+  {
+    "id": "E02_S16",
+    "episode": 2,
+    "scene": 16,
+    "path": "/assets/fish-micha-v1/E02_S16.mp3",
+    "duration": 38.635083,
+    "textSha256": "e3e2670451d160a52dd4ad4de543d0313f231d3fad680586f729e959485754f1"
+  },
+  {
+    "id": "E03_S01",
+    "episode": 3,
+    "scene": 1,
+    "path": "/assets/fish-micha-v1/E03_S01.mp3",
+    "duration": 29.38775,
+    "textSha256": "0ba7ffc6b42688454acfbdd209bfb82c53d81866f414638d6f897712a360e287"
+  },
+  {
+    "id": "E03_S02",
+    "episode": 3,
+    "scene": 2,
+    "path": "/assets/fish-micha-v1/E03_S02.mp3",
+    "duration": 30.641625,
+    "textSha256": "581981f6edf12ee95df573dc35bd7a29d15fd0234da227e941ebffaa10691f10"
+  },
+  {
+    "id": "E03_S03",
+    "episode": 3,
+    "scene": 3,
+    "path": "/assets/fish-micha-v1/E03_S03.mp3",
+    "duration": 30.824458,
+    "textSha256": "5e12700bd657fa142f214e6cae384874fd079340efa516ed0ea50b0608181e90"
+  },
+  {
+    "id": "E03_S04",
+    "episode": 3,
+    "scene": 4,
+    "path": "/assets/fish-micha-v1/E03_S04.mp3",
+    "duration": 37.799167,
+    "textSha256": "30b1d48e07ec546c9dd75d6077794f173392980200a0106aae64a2cb912346ed"
+  },
+  {
+    "id": "E03_S05",
+    "episode": 3,
+    "scene": 5,
+    "path": "/assets/fish-micha-v1/E03_S05.mp3",
+    "duration": 39.549375,
+    "textSha256": "03a8a6216f908e52da871fa4e0ef9704e86e9951f97f23a5bee27b342fba46a9"
+  },
+  {
+    "id": "E03_S06",
+    "episode": 3,
+    "scene": 6,
+    "path": "/assets/fish-micha-v1/E03_S06.mp3",
+    "duration": 35.004083,
+    "textSha256": "42f3466430d7617cbbd8d24520a4a39c164e207f5d9ef53b7a0a96952336a16b"
+  },
+  {
+    "id": "E03_S07",
+    "episode": 3,
+    "scene": 7,
+    "path": "/assets/fish-micha-v1/E03_S07.mp3",
+    "duration": 31.660375,
+    "textSha256": "21b9e33187537ccd182bada8db6a48671d0f98a9c6cc0500f09be400d9366bb8"
+  },
+  {
+    "id": "E03_S08",
+    "episode": 3,
+    "scene": 8,
+    "path": "/assets/fish-micha-v1/E03_S08.mp3",
+    "duration": 33.044875,
+    "textSha256": "b2af5d25429d16f9a5e7de21ec51e89e40235deb679c2b15baa040fb4a50d4c9"
+  },
+  {
+    "id": "E03_S09",
+    "episode": 3,
+    "scene": 9,
+    "path": "/assets/fish-micha-v1/E03_S09.mp3",
+    "duration": 40.437542,
+    "textSha256": "ebd8eb3ea28cbc0a4650118a05d960af88a894fae343b162660fffabe562219c"
+  },
+  {
+    "id": "E03_S10",
+    "episode": 3,
+    "scene": 10,
+    "path": "/assets/fish-micha-v1/E03_S10.mp3",
+    "duration": 43.311,
+    "textSha256": "2335b233ea1f5826e43aacf2e7dee6ba87d9694d2d4b349d6f520d45b7d2afe5"
+  },
+  {
+    "id": "E03_S11",
+    "episode": 3,
+    "scene": 11,
+    "path": "/assets/fish-micha-v1/E03_S11.mp3",
+    "duration": 35.552625,
+    "textSha256": "72bd1efa1b3c2e6eea6d2af7788b3ccab256ba039a4b1daa129ef1b53435efb1"
+  },
+  {
+    "id": "E03_S12",
+    "episode": 3,
+    "scene": 12,
+    "path": "/assets/fish-micha-v1/E03_S12.mp3",
+    "duration": 35.291417,
+    "textSha256": "1e597b702d1ee06211972c7700b196c3b5dc27a72269f78175cfe3a747ba1d4a"
+  },
+  {
+    "id": "E03_S13",
+    "episode": 3,
+    "scene": 13,
+    "path": "/assets/fish-micha-v1/E03_S13.mp3",
+    "duration": 33.697958,
+    "textSha256": "dd08db68d1d75f8738c6ecd6acdebc2fa91379256119b9970314594b2fc5c715"
+  },
+  {
+    "id": "E03_S14",
+    "episode": 3,
+    "scene": 14,
+    "path": "/assets/fish-micha-v1/E03_S14.mp3",
+    "duration": 36.8065,
+    "textSha256": "7cb4b0fb0fe9aaa496c2ca602d35267d9294d49b6e13e9043816b6d252941ffc"
+  },
+  {
+    "id": "E03_S15",
+    "episode": 3,
+    "scene": 15,
+    "path": "/assets/fish-micha-v1/E03_S15.mp3",
+    "duration": 36.310167,
+    "textSha256": "8c573addf65ca9a1883364cb406b762bea56560ad97a016648729684e772e697"
+  },
+  {
+    "id": "E03_S16",
+    "episode": 3,
+    "scene": 16,
+    "path": "/assets/fish-micha-v1/E03_S16.mp3",
+    "duration": 36.623667,
+    "textSha256": "c3d291531915263f95c574416322df365d604832ead724c793c277b9e355f28f"
+  },
+  {
+    "id": "E03_S17",
+    "episode": 3,
+    "scene": 17,
+    "path": "/assets/fish-micha-v1/E03_S17.mp3",
+    "duration": 33.854667,
+    "textSha256": "32441e563bc4d2d05259b2165780c48502b41361e26e599dba052c3155d711b5"
+  },
+  {
+    "id": "E03_S18",
+    "episode": 3,
+    "scene": 18,
+    "path": "/assets/fish-micha-v1/E03_S18.mp3",
+    "duration": 39.471,
+    "textSha256": "f035dec0ae59ad399a90640d973d8d132320f62b609c1bd0d9fc75641ea8080d"
+  },
+  {
+    "id": "E03_S19",
+    "episode": 3,
+    "scene": 19,
+    "path": "/assets/fish-micha-v1/E03_S19.mp3",
+    "duration": 40.724875,
+    "textSha256": "58f665fe4fbc3761c48c782aa6d1a0de769dae513a53a962f685cb5d2ebf6dc2"
+  },
+  {
+    "id": "E03_S20",
+    "episode": 3,
+    "scene": 20,
+    "path": "/assets/fish-micha-v1/E03_S20.mp3",
+    "duration": 37.746917,
+    "textSha256": "a95afccb9aa59edd5725356671ab63f7449baa262a8878923570f3e16465165f"
+  }
+]

@@ -165,3 +165,16 @@ Micha hat ausdrücklich auch die Veröffentlichung an Codex übertragen. Pull Re
 Nach Michas ausdrücklichem Auftrag zur Veröffentlichung wurde PR #1 zusammengeführt. Ausgelieferter Commit `61c32db2e398919e298b7dcc0599dfbb3d99971c`, Cache `historia-v53`; GitHub-Pages-Lauf `39436807778` mit Build und Deployment erfolgreich. Der vorherige Installationsfehler für `core-js` wurde durch die explizite Deaktivierung seines nicht benötigten Installationsskripts behoben.
 
 Live-Browserprüfung auf https://historia.mibaso.de bestätigt zwei Einstiege, vier chronologisch geordnete Einheiten unter https://historia.mibaso.de/lernpfade/, HTTP 200 für alle vier Einzelrouten, tatsächlich laufende Originalaufnahme, gespeicherte Stummschaltung, 390-px-Layout ohne Überbreite, freie Episode 1 und keine JavaScript-Fehler. Öffentlicher Service Worker liefert v53. Unterrichtserprobung und echte iOS-/AirPrint-Prüfung weiterhin offen. Historische Aussagen „nur Vorschau“, „main unverändert“ und „Veröffentlichung ausstehend“ sind für diese Lernpfade damit überholt. Zeitreise und die zusätzliche Historia-Sites-Kopie wurden nicht verändert.
+
+
+## 2026-12-13 – Michas Fish-Stimme lokal in allen 52 Szenen
+
+Micha hat nach erfolgreichen Zeitreise-Hörproben denselben Ablauf für Historia beauftragt. Eigenständiges Repository: `/Users/michaelbaur/.codex/worktrees/eed6/Zeitreise-PWA/App/Historia`, Ausgangscommit `4727063` (Besucherzählung), Cache zuvor v54.
+
+- Alle 52 freigegebenen Sprechertexte unverändert mit derselben privaten Fish-Stimme und Modell `s3-pro-free` erzeugt; insgesamt 29,17 Minuten. API-Schlüssel ausschließlich aus lokaler Konfiguration, nicht im Projekt.
+- Neue MP3s und 16 Episode-1-VTTs: `public/assets/fish-micha-v1/`. `app/fish-audio.ts` bindet gemessene Laufzeiten und Quellen an die drei bestehenden Szenenlisten. Alle vier Lernpfade übernehmen die Aufnahmen. Manifest mit Text-Hashes: `app/data/fishAudio.generated.json`.
+- Originale Audiodateien bleiben erhalten. Sicherung der geänderten Ausgangsdateien sowie Sprechertexte und Erzeugungsnachweis: `/Users/michaelbaur/Documents/Zeitreise-PWA/Austausch/Historia_FishAudio_2026-12-13/`.
+- Cache auf `historia-v55`, Impressum um Hinweis auf KI-Nachbildung der eigenen Stimme ergänzt. Videos bleiben wie bisher stumm; Bild-/Videosteuerung unverändert. VTT-Volltextdauer an neue Aufnahme angepasst, bestehende Leise-Leseabschnitte weiterhin relativ gewichtet (keine Wortausrichtung).
+- Prüfung: 29 Tests bestanden, unveränderte Sprechertexte und 104 Quizfragen durch Hashvergleich abgesichert, alle 52 MP3s vollständig fehlerfrei decodiert, TypeScript und gezielter Linter erfolgreich, Produktionsbuild und Pages-Export erfolgreich. Im Impressum besteht bereits zuvor eine Linter-Meldung zum internen HTML-Link (Zeile 14), nicht durch Audioänderung verursacht.
+- Lokale Produktionsvorschau: `http://127.0.0.1:3006/entdecken`. HTTP-Prüfung aller drei Episoden und vier Lernpfade bestätigt neue Quellen, Audio-Teilabrufe HTTP206 mit audio/mpeg. Vinext meldet beim Start Legacy-Manifest-Warnungen, geprüfte Routen funktionieren.
+- Kein Desktop-/Bildschirmzugriff: Micha verlangt vorher ausdrückliche Zustimmung für jede neue Computer-Use-Prüfung. Keine neue visuelle oder akustische Nutzerabnahme für Historia erfolgt. Keine Veröffentlichung, kein Commit/Push.

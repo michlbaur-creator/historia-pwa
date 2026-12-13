@@ -1,3 +1,4 @@
+import { withFishAudio } from './fish-audio';
 import type { HistoriaScene } from './data';
 
 const episode3Asset = '/assets/historia/episode3';
@@ -1817,7 +1818,7 @@ const episode3ScenePlan: Episode3ScenePlan[] = [
   },
 ];
 
-export const historiaEpisode3Scenes: HistoriaScene[] = episode3ScenePlan.map(
+const historiaEpisode3ScenesOriginal: HistoriaScene[] = episode3ScenePlan.map(
   (plan) => {
     if (plan.scene) return plan.scene;
     const sourceId = plan.sourceId as number;
@@ -1837,4 +1838,8 @@ export const historiaEpisode3Scenes: HistoriaScene[] = episode3ScenePlan.map(
       ...plan.override,
     };
   },
+);
+
+export const historiaEpisode3Scenes: HistoriaScene[] = historiaEpisode3ScenesOriginal.map((scene) =>
+  withFishAudio(3, scene),
 );
